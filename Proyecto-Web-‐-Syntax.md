@@ -1,6 +1,6 @@
 ### Grupo 8
 Laura Sofía Barrero - 202311190  
-Germán Daniel Jiménez - 201817214
-Marlon Stiff Londoño - 202317352
-Sabrina Noguera - 202310720
+Germán Daniel Jiménez - 201817214  
+Marlon Stiff Londoño - 202317352  
+Sabrina Noguera - 202310720  
 
