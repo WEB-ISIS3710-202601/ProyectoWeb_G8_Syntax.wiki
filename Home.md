@@ -10,4 +10,4 @@ Sabrina Noguera - 202310720
 
 [Pith Idea](https://github.com/WEB-ISIS3710-202601/ProyectoWeb_G8_Syntax/wiki/Pitch-Idea)  
 [Historias de Usuario](https://github.com/WEB-ISIS3710-202601/ProyectoWeb_G8_Syntax/wiki/Historias-de-Usuario)  
-[Prototipo]()  
+[Prototipo Figma](https://github.com/WEB-ISIS3710-202601/ProyectoWeb_G8_Syntax/wiki/Prototipo-Figma)  
