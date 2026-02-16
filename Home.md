@@ -9,5 +9,5 @@ Sabrina Noguera - 202310720
 ## Indice
 
 [Pith Idea]()
-[Historias de Usuario]()
+[Historias de Usuario](https://github.com/WEB-ISIS3710-202601/ProyectoWeb_G8_Syntax/wiki/Historias-de-Usuario)  
 [Prototipo]()
