@@ -19,21 +19,3 @@ HU-12 | Germán Jiménez | Como usuario, quiero visualizar un leaderboard, para 
 </body></html><!--EndFragment-->
 </body>
 </html>
-
-
-<html>
-<body>
-<!--StartFragment--><h1 data-start="369" data-end="416">HU-01 – Selección de lenguaje de programación</h1>
-<h3 data-start="418" data-end="441">Información general</h3>
-<div class="TyagGW_tableContainer"><div tabindex="-1" class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-Campo | Valor
--- | --
-ID | HU-01
-Integrante | Sabrina Noguera
-Actor | Usuario
-Prioridad | Alta
-Estado | Pendiente
-
-</div></div><!--EndFragment-->
-</body>
-</html>
